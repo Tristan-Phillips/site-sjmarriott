@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@id": "https://sjmarriott.co.za/#business",
+      "name": "Marriott Bookkeeping and HR Services (Pty) Ltd",
+      "alternateName": "Marriott Bookkeeping & HR",
+      "description": "Plain-language bookkeeping, payroll, VAT, SARS compliance and HR support for small businesses in Pretoria, South Africa.",
+      "url": "https://sjmarriott.co.za",
+      "telephone": "+27637773011",
+      "email": "hello@sjmarriott.co.za",
+      "foundingDate": "2025",
+      "founder": {
+        "@type": "Person",
+        "name": "Samantha Marriott",
+        "jobTitle": "Founder & Principal Consultant",
+        "knowsAbout": ["Bookkeeping", "Payroll", "VAT", "SARS Compliance", "HR Management", "Employment Law"]
+      },
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": -25.7424,
+          "longitude": 28.3025
+        },
+        "geoRadius": "80000"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Silverton",
+        "addressRegion": "Pretoria",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -25.7424,
+        "longitude": 28.3025
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "sameAs": [],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Business Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bookkeeping & Payroll",
+              "description": "Monthly bookkeeping, payroll, VAT returns and SARS compliance support for small businesses."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "HR & Staff Admin",
+              "description": "Employment contracts, PAYE, UIF submissions, HR policies and labour law compliance support."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sjmarriott.co.za/#website",
+      "url": "https://sjmarriott.co.za",
+      "name": "Marriott Bookkeeping & HR Services",
+      "publisher": { "@id": "https://sjmarriott.co.za/#business" },
+      "inLanguage": "en-ZA"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://sjmarriott.co.za/#webpage",
+      "url": "https://sjmarriott.co.za",
+      "name": "Marriott Bookkeeping & HR Services | Pretoria",
+      "isPartOf": { "@id": "https://sjmarriott.co.za/#website" },
+      "about": { "@id": "https://sjmarriott.co.za/#business" },
+      "inLanguage": "en-ZA"
+    }
+  ]
+}

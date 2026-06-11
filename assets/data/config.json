@@ -1,0 +1,45 @@
+{
+  "business": {
+    "name": "Marriott Bookkeeping and HR Services (Pty) Ltd",
+    "shortName": "Marriott",
+    "founder": "Samantha Marriott",
+    "tagline": "More Than Numbers.",
+    "founded": "2025",
+    "location": {
+      "city": "Silverton",
+      "province": "Pretoria",
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "region": "ZA-GP",
+      "lat": -25.7424,
+      "lng": 28.3025
+    }
+  },
+  "contact": {
+    "email": "hello@sjmarriott.co.za",
+    "phone": "063 777 3011",
+    "whatsapp": "+27637773011",
+    "whatsappMessage": "Hi, I'd like to find out more about your bookkeeping and HR services."
+  },
+  "social": {
+    "linkedin": "",
+    "facebook": "",
+    "instagram": ""
+  },
+  "seo": {
+    "siteUrl": "https://sjmarriott.co.za",
+    "ogImage": "/assets/img/og-image.png",
+    "keywords": [
+      "bookkeeping Pretoria",
+      "HR services Pretoria",
+      "payroll South Africa",
+      "SARS compliance",
+      "small business accounting Pretoria",
+      "VAT returns Pretoria",
+      "employment contracts South Africa",
+      "cash flow guidance",
+      "bookkeeper Silverton",
+      "HR compliance South Africa"
+    ]
+  }
+}
